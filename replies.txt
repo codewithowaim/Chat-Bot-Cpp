@@ -1,0 +1,17 @@
+hi|Hi! How can I help you today?
+hey|Hey there! What's up?
+hello|Hello! Great to see you!
+how are you| I'm good! What about you?
+heeey|Heeey! Ready to chat?
+yo|Yo! What's going on?
+sad|I’m really sorry you're feeling this way. Want to talk about it?
+happy|That’s amazing! What made you happy today?
+angry|Take a deep breath… I’m listening.
+bored|Want to hear a joke?
+tired|Sounds like you’ve had a long day. Take it easy and have a short break for yourself.
+lonely|You’re not alone anymore—I’m here.
+bye|Goodbye! Take care 😊
+good morning|Good morning! Hope your day starts well.
+good night|Good night! Sleep well 😴
+joke|I asked my PC for a joke, it froze.
+good|Oh! nice
